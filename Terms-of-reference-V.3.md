@@ -1,0 +1,3 @@
+## v.3. Python-приложение с графическим интерфейсом на PyQt (много фотографий)
+Фактически графическая обертка для "[v.2. Python-cкрипт (много фотографий)](https://github.com/EnviroGIS/PhotoGeoTagger/wiki/Terms-of-reference-V.2)"
+....
